@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+      "weather": {
+        "command": "/Users/JoAmps/.local/bin/uv",
+        "args": [
+          "--directory",
+          "/Users/JoAmps/Documents/MCP",
+          "run",
+          "weather.py"
+        ]
+      }
+    }
+  }
